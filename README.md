@@ -7,11 +7,11 @@ required.
 
 ## Open in the editor
 
-Requires Windows and Plasma Engine 0.12.2.
+Requires Windows and Plasma Engine 0.13.0.
 
 Get the project from the Plasma Launcher's **Samples** page (BrickBreaker, Visual Script), or clone this repository and
 use **Add Existing Project**. The first time the editor opens it, it offers to install the packages listed in
-`Editor/Packages.ddl` (VisualScript 1.4.2, GameUI 1.5.2 and Particles 1.10.2). Accept, and they are
+`Editor/Packages.ddl` (VisualScript 1.5.0, GameUI 1.6.0 and Particles 1.11.0). Accept, and they are
 installed into the project's `Plugins` folder. Then open `Scenes/Main.plScene` and play.
 
 A/D or arrows move, Space or left click launches, P pauses, R restarts. Escape closes the standalone Player (that is the
